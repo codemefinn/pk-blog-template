@@ -158,3 +158,49 @@ You can also include a language name after the opening three backticks, as you n
 ### 7. Open Articles in a New Tab
 
 Hold `Ctrl` (Windows/Linux) or `⌘ Cmd` (macOS) while clicking an article to open it in a new tab.
+
+
+# What's New in v1.2.0
+
+### Article Sharing
+- Added sharing options to each article, including Copy Link and native sharing.
+- Share links use the article's current URL. No additional configuration is required.
+
+### Media Embeds
+- Added support for embedding external content using HTML `<iframe>`, `<audio>`, and `<video>` elements.
+
+**Iframe**
+```html
+<iframe src="https://example.com" width="100%" height="500" loading="lazy"></iframe>
+```
+
+**Audio**
+```html
+<audio controls>
+  <source src="https://example.com/audio.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+```
+
+**Video**
+```html
+<video controls width="100%">
+  <source src="https://example.com/video.mp4" type="video/mp4">
+  Your browser does not support the video element.
+</video>
+```
+
+### Comments
+- Added support for [Giscus](https://giscus.app/) comments, powered by GitHub Discussions.
+- Add the Giscus script to your Carrd site to enable comments. Individual articles can then display their own comment sections.
+- You can control whether comments appear on an article through its frontmatter.
+
+**Frontmatter**
+```yaml
+comments: false
+```
+Set `comments: false` to hide the comment section for an individual article.
+
+### Credit
+- Added a small `~Blog powered by PK~` credit at the end of each article.
+- Set `data-hide-credit="true"` in your embed configuration to hide the credit.
