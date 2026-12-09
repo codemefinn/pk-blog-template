@@ -159,6 +159,7 @@ You can also include a language name after the opening three backticks, as you n
 
 Hold `Ctrl` (Windows/Linux) or `⌘ Cmd` (macOS) while clicking an article to open it in a new tab.
 
+---
 
 # What's New in v1.2.0
 
