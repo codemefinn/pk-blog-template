@@ -191,7 +191,7 @@ Hold `Ctrl` (Windows/Linux) or `⌘ Cmd` (macOS) while clicking an article to op
 </video>
 ```
 
-### Comments
+### Comments - [Setup instructions](https://plugin-kitchen.pkroute.com/article/how-to-add-comments-to-articles)
 - Added support for [Giscus](https://giscus.app/) comments, powered by GitHub Discussions.
 - Add the Giscus script to your Carrd site to enable comments. Individual articles can then display their own comment sections.
 - You can control whether comments appear on an article through its frontmatter.
